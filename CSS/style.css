@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+
+}
+.logo {
+
+    display: block;
+    margin-left:auto ;
+    margin-right: auto;
+    width: 300px;
+    padding-top: 20px;
+}
+
+main{
+    /* border: 2px solid rgba(0, 253, 198, 0.336); */
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+}
+
+h1, h2{
+    color: red;
+    margin-left: 30px;
+}
+
+h2{padding-top: 50px;}
+
+.tabla1{
+    background-color: rgb(212, 208, 208);
+}
+
+.col1{
+    width: 150px;
+}
+
+.col2{
+    width: 280px;
+    font-weight: bolder;
+}
+
+.fila{
+    height: 50px;
+}
+
+.tabla2{
+    background-color: rgb(212, 208, 208);
+}
+
+.col2-1{
+    width: 150px;
+}
+
+.col2-2{
+    width: 280px;
+    font-weight:bolder;
+}
+
+.fila2{
+    height: 50px;
+}
+.col3 {
+    background-color: white;
+
+
+}
+
+h3, h4 {
+
+    color: black;
+    padding-top: 20px;
+    padding-bottom: 15px;
+
+    
+}
+
+
+
+
+.qr { float: left;
+
+
+}
+
+.fila3 {
+    
+    color: red;
+    padding-left: 20px;
+    
+    
+    
+}
+
+span {
+
+    display: block;
+}
+
+.line2 { margin-top: 100px;
+       
+
+}
+
+.si {
+            padding-top: 20px;
+            color: red;
+            padding-left: 800px;
+
+
+}
+
+.no {
+            padding-top: 20px;
+            padding-left: 5px;
+            color: black;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
